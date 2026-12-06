@@ -47,11 +47,11 @@ I'm interested in building AI systems end-to-end: interfaces people actually use
 
 <!-- AUTO:ACTIVITY:START -->
 - Dec 4, 2026: pushed 1 commit to [MominaAli1/IML](https://github.com/MominaAli1/IML).
+- Dec 6, 2026: merged pull request [#8](https://github.com/Arwa-Mahmood/Hue-Me-) in [Arwa-Mahmood/Hue-Me-](https://github.com/Arwa-Mahmood/Hue-Me-).
+- Dec 6, 2026: opened pull request [#8](https://github.com/Arwa-Mahmood/Hue-Me-) in [Arwa-Mahmood/Hue-Me-](https://github.com/Arwa-Mahmood/Hue-Me-).
 - Dec 4, 2026: pushed 1 commit to [Arwa-Mahmood/Hue-Me-](https://github.com/Arwa-Mahmood/Hue-Me-).
 - Dec 4, 2026: merged pull request [#7](https://github.com/Arwa-Mahmood/Hue-Me-) in [Arwa-Mahmood/Hue-Me-](https://github.com/Arwa-Mahmood/Hue-Me-).
 - Dec 4, 2026: opened pull request [#7](https://github.com/Arwa-Mahmood/Hue-Me-) in [Arwa-Mahmood/Hue-Me-](https://github.com/Arwa-Mahmood/Hue-Me-).
-- Dec 1, 2026: pushed 1 commit to [MominaAli1/IML](https://github.com/MominaAli1/IML).
-- Nov 24, 2026: created a branch in [MominaAli1/xv6-labs](https://github.com/MominaAli1/xv6-labs).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
